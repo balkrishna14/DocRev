@@ -1,0 +1,10 @@
+export const doctorReviews = [
+  { id: "ananya-1", doctorId: "ananya-sharma", author: "Neha T.", initials: "NT", rating: 5, date: "2 weeks ago", visitType: "First visit", title: "Clear, calming, and thorough", text: "Dr. Sharma explained every test result clearly and helped me understand the next steps without making me anxious.", tags: ["Clear explanations", "Unhurried", "Compassionate"] },
+  { id: "ananya-2", doctorId: "ananya-sharma", author: "Rahul M.", initials: "RM", rating: 5, date: "1 month ago", visitType: "Follow-up visit", title: "A thoughtful approach", text: "A genuinely thoughtful doctor. I never felt rushed and the care plan was practical and easy to follow.", tags: ["Detailed", "Practical advice"] },
+  { id: "ananya-3", doctorId: "ananya-sharma", author: "Priyanka S.", initials: "PS", rating: 4, date: "2 months ago", visitType: "First visit", title: "Very reassuring consultation", text: "The appointment ran a little late, but Dr. Sharma was patient and answered all my questions.", tags: ["Patient", "Answers questions"] },
+  { id: "rohan-1", doctorId: "rohan-kapoor", author: "Vikram P.", initials: "VP", rating: 5, date: "3 weeks ago", visitType: "First visit", title: "Listened closely", text: "Kind, patient, and very thorough with follow-up. I felt listened to throughout the visit.", tags: ["Thorough", "Follow-up"] },
+  { id: "priya-1", doctorId: "priya-mehta", author: "Meera S.", initials: "MS", rating: 5, date: "1 week ago", visitType: "First visit", title: "Warm and practical", text: "Warm, clear, and practical. I felt comfortable asking every question I had.", tags: ["Warm", "Clear guidance"] },
+  { id: "sameer-1", doctorId: "sameer-verma", author: "Karthik R.", initials: "KR", rating: 5, date: "2 months ago", visitType: "Follow-up visit", title: "Extremely thorough", text: "He found the cause of my knee pain after two inconclusive visits elsewhere. Extremely thorough.", tags: ["Thorough", "Clear plan"] },
+] as const;
+
+export const ratingDistribution = [{ rating: 5, percentage: 84 }, { rating: 4, percentage: 12 }, { rating: 3, percentage: 3 }, { rating: 2, percentage: 1 }, { rating: 1, percentage: 0 }];
