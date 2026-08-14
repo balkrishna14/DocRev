@@ -207,24 +207,24 @@ export function LandingCta() {
   return (
     <section className="py-16 sm:py-24">
       <div className="page-shell">
-        <div className="relative overflow-hidden rounded-3xl bg-[linear-gradient(135deg,#1d4ed8,#7c3aed)] px-6 py-14 text-center text-white sm:px-12 sm:py-16">
-          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(380px_220px_at_82%_0%,rgba(255,255,255,0.18),transparent_70%)]" />
-          <Sparkles aria-hidden="true" className="relative mx-auto size-6" />
-          <h2 className="relative mx-auto mt-4 max-w-xl font-display text-3xl font-extrabold tracking-[-0.04em] text-balance sm:text-4xl">
+        <div className="relative overflow-hidden rounded-3xl bg-[linear-gradient(135deg,#1d4ed8,#7c3aed)] px-6 py-14 text-center text-white sm:px-12 sm:py-16 shadow-xl">
+          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(380px_220px_at_82%_0%,rgba(255,255,255,0.22),transparent_70%)]" />
+          <Sparkles aria-hidden="true" className="relative mx-auto size-6 text-white/90" />
+          <h2 className="relative mx-auto mt-4 max-w-xl font-display text-3xl font-extrabold tracking-[-0.04em] text-balance sm:text-4xl text-white">
             Start making informed healthcare decisions.
           </h2>
-          <p className="relative mx-auto mt-3 max-w-lg text-sm leading-6 text-white/85 sm:text-base">
+          <p className="relative mx-auto mt-3 max-w-lg text-sm leading-6 text-white/90 sm:text-base">
             Join thousands of patients finding trusted doctors through
             meaningful experiences.
           </p>
-          <Button
-            asChild
-            className="relative mt-7 bg-white text-primary hover:bg-white/90 shadow-md font-bold"
-          >
-            <Link to="/auth/signup">
-              Explore DocRev—free <ArrowRight aria-hidden="true" className="ml-1.5 size-4" />
+          <div className="relative mt-8 flex justify-center">
+            <Link
+              to="/auth/signup"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-3.5 text-sm font-extrabold text-blue-900 shadow-lg transition-all hover:bg-slate-50 hover:text-blue-950 hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0"
+            >
+              Explore DocRev—free <ArrowRight aria-hidden="true" className="size-4" />
             </Link>
-          </Button>
+          </div>
         </div>
       </div>
     </section>
