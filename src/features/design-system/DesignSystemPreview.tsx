@@ -3,12 +3,22 @@ import { motion } from "framer-motion";
 
 import { Eyebrow } from "@/components/ui/eyebrow";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 
 const values = [
   { icon: HeartPulse, label: "Patient-first clarity", color: "text-primary" },
   { icon: ShieldCheck, label: "Trusted care signals", color: "text-success" },
-  { icon: Sparkles, label: "Helpful by design", color: "text-accent-foreground" },
+  {
+    icon: Sparkles,
+    label: "Helpful by design",
+    color: "text-accent-foreground",
+  },
 ];
 
 export function DesignSystemPreview() {
@@ -29,7 +39,8 @@ export function DesignSystemPreview() {
             Care begins with <span className="gradient-text">confidence.</span>
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-pretty text-base leading-7 text-muted-foreground sm:text-lg">
-            A calm, trustworthy visual language for every decision in the patient journey.
+            A calm, trustworthy visual language for every decision in the
+            patient journey.
           </p>
         </div>
 
@@ -46,23 +57,42 @@ export function DesignSystemPreview() {
           <div className="grid md:grid-cols-[1.15fr_0.85fr]">
             <CardHeader className="p-6 sm:p-8">
               <Eyebrow className="w-fit">Component language</Eyebrow>
-              <CardTitle className="mt-3 text-2xl">Clear hierarchy, gentle depth.</CardTitle>
+              <CardTitle className="mt-3 text-2xl">
+                Clear hierarchy, gentle depth.
+              </CardTitle>
               <CardDescription>
-                Blue establishes trust, violet adds warmth, and airy surfaces keep complex healthcare choices approachable.
+                Blue establishes trust, violet adds warmth, and airy surfaces
+                keep complex healthcare choices approachable.
               </CardDescription>
               <div className="mt-5 flex flex-wrap gap-3">
-                <Button>Primary action <ArrowUpRight aria-hidden="true" /></Button>
+                <Button>
+                  Primary action <ArrowUpRight aria-hidden="true" />
+                </Button>
                 <Button variant="outline">Secondary action</Button>
               </div>
             </CardHeader>
             <CardContent className="flex items-center bg-muted p-6 sm:p-8">
               <div className="w-full rounded-lg border border-dashed border-border bg-background p-4">
-                <p className="text-xs font-bold uppercase tracking-[0.12em] text-subtle-foreground">Core tokens</p>
+                <p className="text-xs font-bold uppercase tracking-[0.12em] text-subtle-foreground">
+                  Core tokens
+                </p>
                 <div className="mt-4 flex gap-2">
-                  <span className="size-8 rounded-full bg-primary" title="Primary blue" />
-                  <span className="size-8 rounded-full bg-[#7c3aed]" title="Violet gradient stop" />
-                  <span className="size-8 rounded-full bg-success" title="Success green" />
-                  <span className="size-8 rounded-full bg-warning" title="Warning amber" />
+                  <span
+                    className="size-8 rounded-full bg-primary"
+                    title="Primary blue"
+                  />
+                  <span
+                    className="size-8 rounded-full bg-[#7c3aed]"
+                    title="Violet gradient stop"
+                  />
+                  <span
+                    className="size-8 rounded-full bg-success"
+                    title="Success green"
+                  />
+                  <span
+                    className="size-8 rounded-full bg-warning"
+                    title="Warning amber"
+                  />
                 </div>
               </div>
             </CardContent>

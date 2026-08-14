@@ -7,27 +7,34 @@ import { AuthPage } from "@/features/auth/AuthPage";
 import { UserDashboardPage } from "@/features/dashboard/UserDashboardPage";
 import { AdminDashboardPage } from "@/features/admin/AdminDashboardPage";
 import { LandingPage } from "@/features/landing/LandingPage";
-// @ts-ignore - NotFoundPage is provided by a JS module without type declarations
 import { NotFoundPage } from "@/features/NotFound/NotFoundPage";
+import { AuthProvider } from "@/context/AuthContext";
+import { ToastProvider } from "@/components/ui/toast";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 
-/** Application composition point for future routes and providers. */
 export function App() {
-return (
-  <BrowserRouter>
-    <Routes>
-      <Route path="/auth/:mode" element={<AuthPage />} />
-      <Route element={<AppLayout />}>
-        <Route path="/" element={<LandingPage />} />
-        <Route path="/doctors" element={<DoctorsPage />} />
-        <Route path="/doctors/:doctorId" element={<DoctorDetailsPage />} />
-        <Route path="/doctors/:doctorId/reviews" element={<DoctorReviewsPage />} />
-        <Route path="/ai-assistant" element={<AiAssistantPage />} />
-        <Route path="/dashboard" element={<UserDashboardPage />} />
-        <Route path="/admin" element={<AdminDashboardPage />} />
-        <Route path="*" element={<NotFoundPage />} />
-      </Route>
-    </Routes>
-  </BrowserRouter>
-);
+  return (
+    <BrowserRouter>
+      <AuthProvider>
+        <ToastProvider>
+          <Routes>
+            <Route path="/auth/:mode" element={<AuthPage />} />
+            <Route element={<AppLayout />}>
+              <Route path="/" element={<LandingPage />} />
+              <Route path="/doctors" element={<DoctorsPage />} />
+              <Route path="/doctors/:doctorId" element={<DoctorDetailsPage />} />
+              <Route
+                path="/doctors/:doctorId/reviews"
+                element={<DoctorReviewsPage />}
+              />
+              <Route path="/ai-assistant" element={<AiAssistantPage />} />
+              <Route path="/dashboard" element={<UserDashboardPage />} />
+              <Route path="/admin" element={<AdminDashboardPage />} />
+              <Route path="*" element={<NotFoundPage />} />
+            </Route>
+          </Routes>
+        </ToastProvider>
+      </AuthProvider>
+    </BrowserRouter>
+  );
 }

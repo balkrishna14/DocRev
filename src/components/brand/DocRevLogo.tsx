@@ -13,7 +13,11 @@ export function DocRevLogo({ className, compact = false }: DocRevLogoProps) {
       <span className="grid size-8 place-items-center rounded-lg bg-[linear-gradient(135deg,#2563eb,#7c3aed)] text-white shadow-sm">
         <Stethoscope aria-hidden="true" className="size-4" />
       </span>
-      {!compact && <span className="font-display text-xl font-extrabold tracking-[-0.03em] gradient-text">DocRev</span>}
+      {!compact && (
+        <span className="font-display text-xl font-extrabold tracking-[-0.03em] gradient-text">
+          DocRev
+        </span>
+      )}
     </span>
   );
 }

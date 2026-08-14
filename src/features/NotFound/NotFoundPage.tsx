@@ -6,7 +6,6 @@ import { Eyebrow } from "@/components/ui/eyebrow";
 export function NotFoundPage() {
   return (
     <main className="relative flex min-h-[calc(100vh-4rem)] items-center overflow-hidden bg-[radial-gradient(520px_300px_at_8%_0%,rgba(37,99,235,0.09),transparent_70%),radial-gradient(500px_320px_at_96%_20%,rgba(124,58,237,0.08),transparent_70%)] py-16 sm:py-24">
-      {/* Wandering pin path — the "lost" motif, quiet and out of the way */}
       <svg
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 h-full w-full opacity-[0.35]"
@@ -41,8 +40,8 @@ export function NotFoundPage() {
             This page didn&rsquo;t make it to the appointment.
           </h1>
           <p className="mt-4 text-pretty text-base leading-7 text-muted-foreground sm:text-lg">
-            The link may be outdated, or the page has moved. Let&rsquo;s get
-            you back to something useful.
+            The link may be outdated, or the page has moved. Let&rsquo;s get you
+            back to something useful.
           </p>
 
           <div className="mx-auto mt-10 flex max-w-lg flex-col items-stretch gap-3 sm:flex-row sm:justify-center">

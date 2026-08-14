@@ -1,5 +1,10 @@
 import { AiAssistantTeaser } from "@/features/landing/AiAssistantTeaser";
-import { FeaturedDoctors, LandingCta, PatientStories, SpecialtyGrid } from "@/features/landing/DiscoverySections";
+import {
+  FeaturedDoctors,
+  LandingCta,
+  PatientStories,
+  SpecialtyGrid,
+} from "@/features/landing/DiscoverySections";
 import { LandingHero } from "@/features/landing/LandingHero";
 import { TrustReasons } from "@/features/landing/TrustReasons";
 

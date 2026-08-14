@@ -78,7 +78,7 @@ export function AiAssistantPage() {
             </section>
             <p className="flex items-center gap-2 px-1 text-xs text-subtle-foreground">
               <MapPin aria-hidden="true" className="size-3.5 text-primary" />
-              Doctor suggestions are shown near Bengaluru.
+              Doctor suggestions are based on your concern.
             </p>
           </aside>
         </div>

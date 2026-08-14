@@ -1,4 +1,5 @@
 import { HeartHandshake } from "lucide-react";
+import { Link } from "react-router-dom";
 
 import { DocRevLogo } from "@/components/brand/DocRevLogo";
 import { footerNavigation } from "@/mocks/navigation";
@@ -9,9 +10,9 @@ export function Footer() {
       <div className="page-shell py-12 sm:py-16">
         <div className="grid gap-10 lg:grid-cols-[1.4fr_2fr] lg:gap-16">
           <div className="max-w-sm">
-            <a aria-label="DocRev home" href="#top">
+            <Link aria-label="DocRev home" to="/">
               <DocRevLogo />
-            </a>
+            </Link>
             <p className="mt-4 text-sm leading-6 text-muted-foreground">
               Clear information and trusted patient perspectives for better healthcare decisions.
             </p>
@@ -26,13 +27,22 @@ export function Footer() {
               <section key={group.title}>
                 <h2 className="text-xs font-extrabold uppercase tracking-[0.12em] text-subtle-foreground">{group.title}</h2>
                 <ul className="mt-4 space-y-3">
-                  {group.links.map((link) => (
-                    <li key={link.href}>
-                      <a className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground" href={link.href}>
-                        {link.label}
-                      </a>
-                    </li>
-                  ))}
+                  {group.links.map((link) => {
+                    const isInternal = link.href.startsWith("/");
+                    return (
+                      <li key={link.href}>
+                        {isInternal ? (
+                          <Link className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground" to={link.href}>
+                            {link.label}
+                          </Link>
+                        ) : (
+                          <a className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground" href={link.href}>
+                            {link.label}
+                          </a>
+                        )}
+                      </li>
+                    );
+                  })}
                 </ul>
               </section>
             ))}
