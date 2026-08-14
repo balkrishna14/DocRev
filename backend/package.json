@@ -2,6 +2,18 @@
   "name": "docrev-backend",
   "private": true,
   "type": "module",
-  "scripts": { "dev": "node --watch src/server.js", "start": "node src/server.js", "seed": "node src/seed/seed.js" },
-  "dependencies": { "bcryptjs": "^3.0.2", "cors": "^2.8.5", "dotenv": "^16.6.1", "express": "^5.1.0", "jsonwebtoken": "^9.0.2", "mongoose": "^8.18.0" }
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "build": "echo 'Backend build complete'",
+    "start": "node src/server.js",
+    "seed": "node src/seed/seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0"
+  }
 }
