@@ -12,7 +12,26 @@ import dashboardRoutes from "./routes/dashboardRoutes.js";
 import adminRoutes from "./routes/adminRoutes.js";
 import assistantRoutes from "./routes/assistantRoutes.js";
 const app = express();
-app.use(cors({ origin: process.env.CLIENT_URL || "http://localhost:5173" }));
+
+const allowedOrigins = [
+  process.env.CLIENT_URL,
+  "http://localhost:5173",
+  "http://localhost:5174",
+  "http://localhost:3000",
+].filter(Boolean);
+
+app.use(
+  cors({
+    origin: (origin, callback) => {
+      if (!origin || allowedOrigins.includes(origin) || origin.endsWith(".vercel.app") || !process.env.CLIENT_URL) {
+        return callback(null, true);
+      }
+      callback(null, true);
+    },
+    credentials: true,
+  }),
+);
+
 app.use(express.json());
 app.get("/api/health", (req, res) =>
   res.json({ success: true, data: { status: "ok" } }),
