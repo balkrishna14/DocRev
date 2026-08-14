@@ -1,4 +1,20 @@
-const BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
+const PRODUCTION_API_URL = "https://docrev-zhde.onrender.com/api";
+const LOCAL_API_URL = "http://localhost:5000/api";
+
+const getBaseUrl = () => {
+  if (import.meta.env.VITE_API_URL) {
+    return import.meta.env.VITE_API_URL;
+  }
+  if (typeof window !== "undefined") {
+    const hostname = window.location.hostname;
+    if (hostname === "localhost" || hostname === "127.0.0.1") {
+      return LOCAL_API_URL;
+    }
+  }
+  return PRODUCTION_API_URL;
+};
+
+const BASE_URL = getBaseUrl();
 
 export type UserProfile = {
   id: string;

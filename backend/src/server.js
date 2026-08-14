@@ -13,21 +13,9 @@ import adminRoutes from "./routes/adminRoutes.js";
 import assistantRoutes from "./routes/assistantRoutes.js";
 const app = express();
 
-const allowedOrigins = [
-  process.env.CLIENT_URL,
-  "http://localhost:5173",
-  "http://localhost:5174",
-  "http://localhost:3000",
-].filter(Boolean);
-
 app.use(
   cors({
-    origin: (origin, callback) => {
-      if (!origin || allowedOrigins.includes(origin) || origin.endsWith(".vercel.app") || !process.env.CLIENT_URL) {
-        return callback(null, true);
-      }
-      callback(null, true);
-    },
+    origin: true,
     credentials: true,
   }),
 );
